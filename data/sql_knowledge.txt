@@ -1,0 +1,32 @@
+SQL Error: table not found
+
+IMPORTANT RULE:
+All employee tables are stored in HR_DB.PUBLIC schema.
+
+Fix:
+Use:
+SELECT * FROM HR_DB.PUBLIC.employees;
+
+NOT:
+SELECT * FROM employees;
+
+
+SQL Error: column not found
+
+IMPORTANT RULE:
+Column names must match exactly with table schema.
+
+Fix:
+Run:
+DESCRIBE TABLE HR_DB.PUBLIC.employees;
+
+Then use correct column names.
+
+
+SQL Error: permission denied
+
+IMPORTANT RULE:
+User must have SELECT access.
+
+Fix:
+GRANT SELECT ON TABLE HR_DB.PUBLIC.employees TO ROLE your_role;

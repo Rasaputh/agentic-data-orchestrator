@@ -1,0 +1,108 @@
+[
+  {
+    "timestamp": "2026-04-29 00:31:25",
+    "status": "success",
+    "original_columns": [],
+    "fixed_columns": [],
+    "rows_loaded": 0,
+    "mismatch_detected": false,
+    "risk_level": "low",
+    "fix_applied": false,
+    "agents_run": [
+      "Diagnose",
+      "Fix",
+      "Risk",
+      "Execution",
+      "Notify"
+    ],
+    "duration_sec": 4.9
+  },
+  {
+    "timestamp": "2026-04-29 00:22:26",
+    "status": "success",
+    "original_columns": [],
+    "fixed_columns": [],
+    "rows_loaded": 0,
+    "mismatch_detected": false,
+    "risk_level": "low",
+    "fix_applied": false,
+    "agents_run": [
+      "Diagnose",
+      "Fix",
+      "Risk",
+      "Execution",
+      "Notify"
+    ],
+    "duration_sec": 4.9
+  },
+  {
+    "timestamp": "2026-04-29 10:15:00",
+    "status": "success",
+    "original_columns": [
+      "user_id",
+      "full_name"
+    ],
+    "fixed_columns": [
+      "id",
+      "name"
+    ],
+    "rows_loaded": 2,
+    "mismatch_detected": true,
+    "risk_level": "low",
+    "fix_applied": true,
+    "agents_run": [
+      "Diagnose",
+      "Fix",
+      "Risk",
+      "Execution",
+      "Notify"
+    ],
+    "duration_sec": 4.9
+  },
+  {
+    "timestamp": "2026-04-29 09:30:00",
+    "status": "success",
+    "original_columns": [
+      "emp_id",
+      "emp_name"
+    ],
+    "fixed_columns": [
+      "id",
+      "name"
+    ],
+    "rows_loaded": 5,
+    "mismatch_detected": true,
+    "risk_level": "low",
+    "fix_applied": true,
+    "agents_run": [
+      "Diagnose",
+      "Fix",
+      "Risk",
+      "Execution",
+      "Notify"
+    ],
+    "duration_sec": 5.2
+  },
+  {
+    "timestamp": "2026-04-29 08:45:00",
+    "status": "success",
+    "original_columns": [
+      "id",
+      "name"
+    ],
+    "fixed_columns": [
+      "id",
+      "name"
+    ],
+    "rows_loaded": 3,
+    "mismatch_detected": false,
+    "risk_level": "low",
+    "fix_applied": false,
+    "agents_run": [
+      "Diagnose",
+      "Execution",
+      "Notify"
+    ],
+    "duration_sec": 2.1
+  }
+]
